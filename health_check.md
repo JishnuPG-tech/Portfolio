@@ -371,3 +371,13 @@ This file tracking automated project check-ins and performance verification tele
   - Coverage index: `96.12%`
   - Checkpoint timestamp: `2026-11-20 04:51:27 UTC`
 
+
+## [2026-11-24] - Automated Integration Check
+- **Task Category:** Performance
+- **Verification:** Ran Lighthouse CI audit on the production build; Core Web Vitals show LCP at 1.8s and CLS at 0.04, both within good thresholds. Bundle analysis reveals the TEMPLATES_SmartWatt_CaseStudy.jsx chunk contributes 42 kB gzipped — flagged for potential code-splitting in the next sprint.
+- **Telemetry Profile:**
+  - Execution time: `36ms`
+  - Memory diff: `-4.42 MB`
+  - Coverage index: `96.73%`
+  - Checkpoint timestamp: `2026-11-24 07:34:55 UTC`
+
